@@ -1,5 +1,7 @@
-### [[Home]]
-### Mods
+[[Home]]
+<details>
+<summary>Mods</summary>
+
 Anti Mob Griefing\
 Armor Stand Editor\
 Armored Elytra\
@@ -12,3 +14,4 @@ Head Index\
 Silence Mobs\
 Sit\
 Teleport
+</details>
