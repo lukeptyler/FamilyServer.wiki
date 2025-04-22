@@ -13,8 +13,8 @@ $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ Graves $${\col
 | Command | Description |
 | --- | --- |
 | [\graves](Graves) | lists your active gravestones |
-| [\head](Head_Index) | open head index menu |
-| [\trigger ch_toggle](Coordinates_HUD) | toggle coordinates display |
+| [\head](Head-Index) | open head index menu |
+| [\trigger ch_toggle](Coordinates-HUD) | toggle coordinates display |
 | [\polydex](Furniture) | crafting recipe reference |
 | [\home <name>](Teleports) | teleport to your home named <name> |
 | [\sethome <name>](Teleports) | creates a home named <name> |
@@ -29,15 +29,15 @@ $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ Graves $${\col
 | [\back](Teleports) | teleport to position before previous teleport |
 
 ## Mod List
-* [Anti Mob Griefing](Anti_Mob_Griefing)
-* [Armor Stand Editor](Armor_Stand_Editor)
-* [Armored Elytra](Armored_Elytra)
-* [Coordinates HUD](Armored_Elytra)
-* [Crafting Tweaks](Crafting_Tweaks)
-* [Custom Nether Portals](Custom_Nether_Portals)
+* [Anti Mob Griefing](Anti-Mob-Griefing)
+* [Armor Stand Editor](Armor-Stand-Editor)
+* [Armored Elytra](Armored-Elytra)
+* [Coordinates HUD](Armored-Elytra)
+* [Crafting Tweaks](Crafting-Tweaks)
+* [Custom Nether Portals](Custom-Nether-Portals)
 * [[Furniture]]
 * [[Graves]]
-* [Head Index](Head_Index)
-* [Silence Mobs](Silence_Mobs)
+* [Head Index](Head-Index)
+* [Silence Mobs](Silence-Mobs)
 * [[Sit]]
 * [[Teleports]]
