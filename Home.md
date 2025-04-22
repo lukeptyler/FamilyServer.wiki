@@ -27,6 +27,7 @@ $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ [[Graves]] $${
 | [\tpaaccept](Teleports) | accepts a tpa/tpahere request |
 | [\tpadeny](Teleports) | denies a tpa/tpahere request |
 | [\back](Teleports) | teleport to position before previous teleport |
+| \spawn | teleports to world spawn |
 
 ## Mod List
 * [Anti Mob Griefing](Anti-Mob-Griefing)
