@@ -17,9 +17,9 @@ Later on if you want to add a public warp to the server, let Tcbapo know
 When you are done reseting your old warps, let Tcbapo know
 
 ### Commands
-/tp &lt;x&gt; &lt;y&gt; &lt;z&gt; -- Teleport to given coordinates\
-/warp add &lt;warp&gt; -- Add a public warp named <warp>\
-/warp remove &lt;warp&gt; -- Removes the public warp named <warp>\
-/spawn -- Teleport to the Overworld spawn\
-/nether -- Teleport to the Nether\
-/end -- Teleport to the End
+**/tp &lt;x&gt; &lt;y&gt; &lt;z&gt;** -- Teleport to given coordinates\
+**/warp add &lt;warp&gt;** -- Add a public warp named <warp>\
+**/warp remove &lt;warp&gt;** -- Removes the public warp named <warp>\
+**/spawn** -- Teleport to the Overworld spawn\
+**/nether** -- Teleport to the Nether\
+**/end** -- Teleport to the End
