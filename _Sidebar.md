@@ -2,9 +2,9 @@
 <details>
 <summary>Mods</summary>
 
-Anti Mob Griefing\
-Armor Stand Editor\
-Armored Elytra\
+[[Anti Mob Griefing]]\
+[[Armor Stand Editor]]\
+[[Armored Elytra]]\
 Coordinates HUD\
 Crafting Tweaks\
 Custom Nether Portals\
