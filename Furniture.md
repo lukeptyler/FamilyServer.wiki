@@ -18,4 +18,4 @@ To get furniture recipes:
 4. Clicking any item in the top inventory will show you the recipe
 
 ### Commands
-/polydex -- Opens menu to see crafting recipes
+**/polydex** -- Opens menu to see crafting recipes
