@@ -1,5 +1,5 @@
 [[Home]]\
-[[Transfering-Warps]]
+[How to transfer warps](Transfering-Warps)
 
 **Mods**\
 [Anti Mob Griefing](Anti-Mob-Griefing)\
