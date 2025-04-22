@@ -1,5 +1,5 @@
 Unfortunately we have to transfer the warps from before the update manually\
-To do this, you temporarily have the ability to use the **/tp** command to go to you old warps and reset them as homes
+To do this, you temporarily have the ability to use the **/tp** command to go to you old warps and reset them as homes\
 Please only use command this to reset old warps
 
 In Discord you will find a link to a google sheet that has the info of your old warps\
