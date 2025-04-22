@@ -1,4 +1,4 @@
-Unfortunately we have to transfer the warps from before the update manually using\
+Unfortunately we have to transfer the warps from before the update manually\
 To do this, you temporarily have the ability to use the **/tp** command to go to you old warps and reset them as homes
 Please only use command this to reset old warps
 
