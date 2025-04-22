@@ -13,31 +13,31 @@ $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ Graves $${\col
 | Command | Description |
 | --- | --- |
 | [\graves](Graves) | lists your active gravestones |
-| \head | open head index menu |
-| \trigger ch_toggle | toggle coordinates display |
-| \polydex | crafting recipe reference |
-| \home <name> | teleport to your home named <name> |
-| \sethome <name> | creates a home named <name> |
-| \delhome <name> | delete a home named <name> |
-| \listhomes | lists all homes |
-| \warp <warp> | teleport to a warp point called <warp> |
-| \warps list | lists all warps |
-| \tpa <target> | initiates a tpa request to <target> |
-| \tpahere <target> | initiates a tpahere request for <target> |
-| \tpaaccept | accepts a tpa/tpahere request from <target> |
-| \tpadeny | denies a tpa/tpahere request from <target> |
-| \back | teleport to position before previous teleport |
+| [\head](Head_Index) | open head index menu |
+| [\trigger ch_toggle](Coordinates_HUD) | toggle coordinates display |
+| [\polydex](Furniture) | crafting recipe reference |
+| [\home <name>](Teleports) | teleport to your home named <name> |
+| [\sethome <name>](Teleports) | creates a home named <name> |
+| [\delhome <name>](Teleports) | delete a home named <name> |
+| [\listhomes](Teleports) | lists all homes |
+| [\warp <warp>](Teleports) | teleport to a warp point called <warp> |
+| [\warps list](Teleports) | lists all warps |
+| [\tpa <target>](Teleports) | initiates a tpa request to <target> |
+| [\tpahere <target>](Teleports) | initiates a tpahere request for <target> |
+| [\tpaaccept](Teleports) | accepts a tpa/tpahere request from <target> |
+| [\tpadeny](Teleports) | denies a tpa/tpahere request from <target> |
+| [\back](Teleports) | teleport to position before previous teleport |
 
 ## Mod List
-* [[Anti Mob Griefing]]
-* [[Armor Stand Editor]]
-* [[Armored Elytra]]
-* [[Coordinates HUD]]
-* [[Crafting Tweaks]]
-* [[Custom Nether Portals]]
+* [Anti Mob Griefing](Anti_Mob_Griefing)
+* [Armor Stand Editor](Armor_Stand_Editor)
+* [Armored Elytra](Armored_Elytra)
+* [Coordinates HUD](Armored_Elytra)
+* [Crafting Tweaks](Crafting_Tweaks)
+* [Custom Nether Portals](Custom_Nether_Portals)
 * [[Furniture]]
 * [[Graves]]
-* [[Head Index]]
-* [[Silence Mobs]]
+* [Head Index](Head_Index)
+* [Silence Mobs](Silence_Mobs)
 * [[Sit]]
-* [[Teleport]]
+* [[Teleports]]
