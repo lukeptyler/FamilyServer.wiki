@@ -3,7 +3,8 @@ To do this, you temporarily have the ability to use the **/tp** command to go to
 Please only use this command to reset old warps
 
 In Discord you will find a link to a google sheet that has the info of your old warps\
-Run **/tp &lt;x&gt; &lt;y&gt; &lt;z&gt;** to teleport to the warp location (you can just copy and paste the cell for the coords)\
+Run **/tp &lt;x&gt; &lt;y&gt; &lt;z&gt;** to teleport to the warp location (you can just copy and paste the cell for the coords)
+
 Use the [/sethome](Teleports) command to set a new home there (you can only set a max of 20 homes)
 
 If you want this to be a public warp that anyone can go to, use the command **/warps add &lt;warp&gt;**\
