@@ -1,5 +1,5 @@
 Unfortunately we have to transfer the warps from before the update manually using\
-To do this, you temporarily have the ability to use the /tp command to go to you old warps and reset them as homes
+To do this, you temporarily have the ability to use the [/tp](Transfering-Warps#Commands) command to go to you old warps and reset them as homes
 
 In Discord you will find a link to a google sheet that has the info of your old warps\
 Run [/tp &lt;x&gt; &lt;y&gt; &lt;z&gt;](Transfering-Warps#Commands) to teleport to the warp location (you can just copy and paste the cell for the coords)\
