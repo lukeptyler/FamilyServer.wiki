@@ -2,7 +2,7 @@
 How to transfer warps from before the update\
 $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ Graves $${\color{red}\text{mod for more details}}$$
 
-[test](test page)
+[test](Family\ Serve/test\ page.md)
 
 ## What's new since 1.20.4
 * [Armored Paws](https://minecraft.wiki/w/Armored_Paws)
