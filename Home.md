@@ -12,7 +12,7 @@ $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ Graves $${\col
 ## Command Reference
 | Command | Description |
 | --- | --- |
-| [\graves](Anti Mob Griefing] | lists your active gravestones |
+| [\graves](Anti Mob Griefing) | lists your active gravestones |
 | \head | open head index menu |
 | \trigger ch_toggle | toggle coordinates display |
 | \polydex | crafting recipe reference |
