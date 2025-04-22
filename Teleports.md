@@ -1,6 +1,8 @@
 We now have 3 different ways to teleport around the server
 
-## Homes
+/back -- Teleports you back to where you were before your last teleport
+
+# Homes
 Private homes that only you can go to
 ### Commands
 /home <name> -- Teleport to your home named <name>\
@@ -8,12 +10,16 @@ Private homes that only you can go to
 /delhome <name> -- Removes your home named <name>\
 /listhomes -- Lists all your homes
 
-## Warps
+# Warps
 Public warps that anybody can go to
 ### Commands
 /warp <warp> -- Teleports to warp named <warp>\
 /warps -- Lists all the warps
 
-## Tpa
+# Tpa
+Teleport with other players
+### Commands
 /tpa <target> -- Asks to teleport to <target>\
 /tpahere <target> -- Asks <target> to teleport to you\
+/tpaaccept -- Accepts teleport request
+/tpadeny -- Denies teleport request
