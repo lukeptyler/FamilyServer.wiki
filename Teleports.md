@@ -3,7 +3,9 @@ We now have 3 different ways to teleport around the server
 /back -- Teleports you back to where you were before your last teleport
 
 # Homes
-Private homes that only you can go to
+Private homes that only you can go to\
+You can have a max of 20 homes
+
 ### Commands
 /home <name> -- Teleport to your home named <name>\
 /sethome <name> -- Sets a new home at your location named <name>\
