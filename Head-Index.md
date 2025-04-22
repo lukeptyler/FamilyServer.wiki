@@ -1,6 +1,6 @@
 Over 85,000 heads for extra decorating options!
 
-Use /head to open the menu\
+Use [/head](Head-Index#Commands) to open the menu\
 ![Head_Index_menu](https://github.com/user-attachments/assets/f9ed18a9-0b0f-4475-97e2-0482fe7bb392)\
 ![Head_Index_animals](https://github.com/user-attachments/assets/8045074b-0005-4294-ae5a-81e14aa87356)
 
@@ -12,5 +12,5 @@ Search for heads by selecting "Search" and typing the search term into the anvil
 
 ### Commands
 /head -- Opens head index menu\
-/head player <name> -- Gives you that player's head\
-/head search <term> -- Searched for heads matching <term>
+/head player &lt;name&gt; -- Gives you that player's head\
+/head search &lt;term&gt; -- Searched for heads matching &lt;term&gt;
