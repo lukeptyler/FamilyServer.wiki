@@ -21,5 +21,5 @@ Teleport with other players
 ### Commands
 /tpa <target> -- Asks to teleport to <target>\
 /tpahere <target> -- Asks <target> to teleport to you\
-/tpaaccept -- Accepts teleport request
+/tpaaccept -- Accepts teleport request\
 /tpadeny -- Denies teleport request
