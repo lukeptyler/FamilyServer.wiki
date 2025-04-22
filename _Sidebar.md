@@ -1,7 +1,6 @@
 [[Home]]
-<details>
-<summary>Mods</summary>
 
+**Mods**\
 [Anti Mob Griefing](Anti-Mob-Griefing)\
 [Armor Stand Editor](Armor-Stand-Editor)\
 [Armored Elytra](Armored-Elytra)\
@@ -14,4 +13,3 @@
 [Silence Mobs](Silence-Mobs)\
 [[Sit]]\
 [[Teleports]]
-</details>
