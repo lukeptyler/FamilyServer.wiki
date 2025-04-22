@@ -10,7 +10,7 @@ $${\color{red}\text{Warning: Break furniture with an axe or it won't drop}}$$
 ![Furniture_cut_planks](https://github.com/user-attachments/assets/66950435-f6b4-4304-a849-11469990256c)
 
 To get furniture recipes:
-1. Run /polydex command
+1. Run **/polydex** command
 2. Click the green book until it says "by source"
 ![Furniture_polydex_group](https://github.com/user-attachments/assets/f651cadc-5083-43c2-9c0a-287292ad0af9)
 3. Click the Cut Planks item that says "tsa" in the bottom inventory
