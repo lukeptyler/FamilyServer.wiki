@@ -2,16 +2,16 @@
 <details>
 <summary>Mods</summary>
 
-[[Anti Mob Griefing]]\
-[[Armor Stand Editor]]\
-[[Armored Elytra]]\
-[[Coordinates HUD]]\
-[[Crafting Tweaks]]\
-[[Custom Nether Portals]]\
+[Anti Mob Griefing](Anti_Mob_Griefing)\
+[Armor Stand Editor](Armor_Stand_Editor)\
+[Armored Elytra](Armored_Elytra)\
+[Coordinates HUD](Coordinates_HUD)\
+[Crafting Tweaks](Crafting_Tweaks)\
+[Custom Nether Portals](Custom_Nether_Portals)\
 [[Furniture]]\
 [[Graves]]\
-[[Head Index]]\
-[[Silence Mobs]]\
+[Head Index](Head_Index)\
+[Silence Mobs](Silence_Mobs)\
 [[Sit]]\
 [[Teleport]]
 </details>
