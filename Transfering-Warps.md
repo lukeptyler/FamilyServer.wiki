@@ -9,7 +9,7 @@ Use the [/sethome](Teleports) command to set a new home there (you can only set 
 You can use the command **/spawn**, **/nether**, and **/end** to change dimension\
 Please only use these for reseting old warps, they will be removed later
 
-If you want this to be a public warp that anyone can go to, use the command /warps add **&lt;warp&gt;**\
+If you want this to be a public warp that anyone can go to, use the command **/warps add &lt;warp&gt;**\
 Please only use this for things like base locations, notable build, farms, etc., not in place of homes\
 If you need to remove a public warp you added, use /warps remove **&lt;warp&gt;**\
 Later on if you want to add a public warp to the server, let Tcbapo know
