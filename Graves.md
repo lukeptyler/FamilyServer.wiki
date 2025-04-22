@@ -7,4 +7,4 @@ Right-click on your grave to access your items\
 Shift + Right-click to automatically empty your grave into your inventory
 
 ### Commands
-\graves -- Shows a list of all your graves. Hovering over them gives you the coords, clicking lets you see what's in it
+/graves -- Shows a list of all your graves. Hovering over them gives you the coords, clicking lets you see what's in it
