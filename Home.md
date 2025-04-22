@@ -29,15 +29,15 @@ $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ Graves $${\col
 | \back | teleport to position before previous teleport |
 
 ## Mod List
-* Anti Mob Griefing
-* Armor Stand Editor
-* Armored Elytra
-* Coordinates HUD
-* Crafting Tweaks
-* Custom Nether Portals
-* Furniture
-* Graves
-* Head Index
-* Silence Mobs
-* Sit
-* Teleport
+* [[Anti Mob Griefing]]
+* [[Armor Stand Editor]]
+* [[Armored Elytra]]
+* [[Coordinates HUD]]
+* [[Crafting Tweaks]]
+* [[Custom Nether Portals]]
+* [[Furniture]]
+* [[Graves]]
+* [[Head Index]]
+* [[Silence Mobs]]
+* [[Sit]]
+* [[Teleport]]
