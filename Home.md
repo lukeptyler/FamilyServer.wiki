@@ -32,7 +32,7 @@ $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ [[Graves]] $${
 * [Anti Mob Griefing](Anti-Mob-Griefing)
 * [Armor Stand Editor](Armor-Stand-Editor)
 * [Armored Elytra](Armored-Elytra)
-* [Coordinates HUD](Armored-Elytra)
+* [Coordinates HUD](Coordinates-HUD)
 * [Crafting Tweaks](Crafting-Tweaks)
 * [Custom Nether Portals](Custom-Nether-Portals)
 * [[Furniture]]
