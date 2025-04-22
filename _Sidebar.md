@@ -13,5 +13,5 @@
 [Head Index](Head_Index)\
 [Silence Mobs](Silence_Mobs)\
 [[Sit]]\
-[[Teleport]]
+[[Teleports]]
 </details>
