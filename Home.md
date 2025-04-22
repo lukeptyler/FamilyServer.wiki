@@ -16,14 +16,14 @@ $${\color{red}\text{Warning: Keep Inventory is turned off see}}$$ [[Graves]] $${
 | [\head](Head-Index) | open head index menu |
 | [\trigger ch_toggle](Coordinates-HUD) | toggle coordinates display |
 | [\polydex](Furniture) | crafting recipe reference |
-| [\home <name>](Teleports) | teleport to your home named <name> |
-| [\sethome <name>](Teleports) | creates a home named <name> |
-| [\delhome <name>](Teleports) | delete a home named <name> |
+| [\home &lt;name&gt;](Teleports) | teleport to your home named <name> |
+| [\sethome &lt;name&gt;](Teleports) | creates a home named <name> |
+| [\delhome &lt;name&gt;](Teleports) | delete a home named <name> |
 | [\listhomes](Teleports) | lists all homes |
-| [\warp <warp>](Teleports) | teleport to a warp point called <warp> |
+| [\warp &lt;warp&gt;](Teleports) | teleport to a warp point called <warp> |
 | [\warps list](Teleports) | lists all warps |
-| [\tpa <target>](Teleports) | initiates a tpa request to <target> |
-| [\tpahere <target>](Teleports) | initiates a tpahere request for <target> |
+| [\tpa &lt;target&gt;](Teleports) | initiates a tpa request to <target> |
+| [\tpahere &lt;target&gt;](Teleports) | initiates a tpahere request for <target> |
 | [\tpaaccept](Teleports) | accepts a tpa/tpahere request from <target> |
 | [\tpadeny](Teleports) | denies a tpa/tpahere request from <target> |
 | [\back](Teleports) | teleport to position before previous teleport |
