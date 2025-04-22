@@ -1,1 +1,1 @@
-x
+Naming a mob "Silence me", "silence me", or "silence_me" with a name tag will make that mob no longer make noise
