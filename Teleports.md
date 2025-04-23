@@ -13,10 +13,14 @@ You can have a max of 20 homes
 **/listhomes** -- Lists all your homes
 
 # Warps
-Public warps that anybody can go to
+Public warps that anybody can go to\
+Please use these sparingly for things like bases, notable builds, farms, etc. to prevent the list from getting cluttered\
+Make sure to use descriptive names so people know where they're going
 ### Commands
 **/warp &lt;warp&gt;** -- Teleports to warp named &lt;warp&gt;\
-**/warps** -- Lists all the warps
+**/warps add &lt;warp&gt;** -- Sets a new warp at your location named &lt;warp&gt;\
+**/warps remove &lt;warp&gt;** -- Removes the warp named &lt;warp&gt; (only remove warps you've set)\
+**/warps list** -- Lists all the warps
 
 # Tpa
 Teleport with other players
