@@ -9,7 +9,7 @@ The numbers will be red but the command will still work
 Use the [/sethome](Teleports#Homes) command to set a new home there (you can only set a max of 20 homes)\
 Use the [/warps add](Teleports#Warps) command to set a public warp (only for thing like bases, notable builds, farms, etc.)
 
-When you are done reseting your old warps or have any questions, let Tcbapo know
+### When you are done reseting your old warps or have any questions, let Tcbapo know
 
 ### Commands
 **/tp &lt;x&gt; &lt;y&gt; &lt;z&gt;** -- Teleport to given coordinates\
