@@ -21,8 +21,8 @@ $${\color{red}\text{Warning: Keep Inventory is turned off, see}}$$ [[Graves]] $$
 | [**/delhome &lt;name&gt;**](Teleports#Homes) | deletes a home named &lt;name&gt; |
 | [**/listhomes**](Teleports#Homes) | lists all homes |
 | [**/warp &lt;warp&gt;**](Teleports#Warps) | teleport to a warp point called &lt;warp&gt; |
-| [**/warps add &lt;warp&gt;**](Teleport#Warps) | creates a warp named &lt;warp&gt; |
-| [**/warps remove &lt;warp&gt;**](Teleport#Warps) | deletes a warp named &lt;warp&gt; |
+| [**/warps add &lt;warp&gt;**](Teleports#Warps) | creates a warp named &lt;warp&gt; |
+| [**/warps remove &lt;warp&gt;**](Teleports#Warps) | deletes a warp named &lt;warp&gt; |
 | [**/warps list**](Teleports#Warps) | lists all warps |
 | [**/tpa &lt;target&gt;**](Teleports#Tpas) | initiates a tpa request to &lt;target&gt; |
 | [**/tpahere &lt;target&gt;**](Teleports#Tpas) | initiates a tpahere request for &lt;target&gt; |
