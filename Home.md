@@ -1,6 +1,6 @@
 # Welcome to the Family Server Wiki!
 ### [How to transfer warps from before the update](Transfering-Warps)
-$${\color{red}\text{Warning: Keep Inventory is turned off, see}}$$ [[Graves]] $${\color{red}\text{mod for more details}}$$
+### $${\color{red}\text{Warning: Keep Inventory is turned off, see}}$$ [[Graves]] $${\color{red}\text{mod for more details}}$$
 
 If you run into any issues with anything on the server, send Tcbapo a message on Discord
 
