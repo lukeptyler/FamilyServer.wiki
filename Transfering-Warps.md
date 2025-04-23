@@ -6,19 +6,15 @@ In Discord you will find a link to a google sheet that has the info of your old 
 Run **/tp &lt;x&gt; &lt;y&gt; &lt;z&gt;** to teleport to the warp location (you can just copy and paste the cell for the coords)\
 The numbers will be red but the command will still work
 
-Use the [/sethome](Teleports) command to set a new home there (you can only set a max of 20 homes)
+Use the [/sethome](Teleports#Homes) command to set a new home there (you can only set a max of 20 homes)\
+Use the [/warps add](Teleports#Warps) command to set a public warp (only for thing like bases, notable builds, farms, etc.)
 
-If you want this to be a public warp that anyone can go to, use the command **/warps add &lt;warp&gt;**\
-Please only use this for things like base locations, notable build, farms, etc., not in place of homes\
-If you need to remove a public warp you added, use /warps remove **&lt;warp&gt;**\
-Later on if you want to add a public warp to the server, let Tcbapo know
-
-When you are done reseting your old warps, let Tcbapo know
+When you are done reseting your old warps or have any questions, let Tcbapo know
 
 ### Commands
 **/tp &lt;x&gt; &lt;y&gt; &lt;z&gt;** -- Teleport to given coordinates\
-**/warp add &lt;warp&gt;** -- Add a public warp named <warp>\
-**/warp remove &lt;warp&gt;** -- Removes the public warp named <warp>\
+**/sethome &lt;name&gt; -- Sets a private home at your location\
+**/warps add &lt;warp&gt; -- Sets a public warp at your location\
 **/spawn** -- Teleport to the Overworld spawn\
 **/nether** -- Teleport to the Nether\
 **/end** -- Teleport to the End
