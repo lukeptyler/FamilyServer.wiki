@@ -2,6 +2,8 @@
 ### [How to transfer warps from before the update](Transfering-Warps)
 $${\color{red}\text{Warning: Keep Inventory is turned off, see}}$$ [[Graves]] $${\color{red}\text{mod for more details}}$$
 
+If you run into any issues with anything on the server, send Tcbapo a message on Discord
+
 ## What's new since 1.20.4
 * [Armored Paws](https://minecraft.wiki/w/Armored_Paws)
 * [Tricky Trials](https://minecraft.wiki/w/Tricky_Trials)
