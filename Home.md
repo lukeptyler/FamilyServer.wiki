@@ -4,11 +4,11 @@
 If you run into any issues with anything on the server, send Tcbapo a message on Discord
 
 ## What's new since 1.20.4
-* [Armored Paws](https://minecraft.wiki/w/Armored_Paws)
-* [Tricky Trials](https://minecraft.wiki/w/Tricky_Trials)
-* [Bundles of Bravery](https://minecraft.wiki/w/Bundles_of_Bravery)
-* [The Garden Awakens](https://minecraft.wiki/w/The_Garden_Awakens)
-* [Spring to Life](https://minecraft.wiki/w/Spring_to_Life)
+* [Armored Paws (1.20.5)](https://minecraft.wiki/w/Armored_Paws)
+* [Tricky Trials (1.21)](https://minecraft.wiki/w/Tricky_Trials)
+* [Bundles of Bravery (1.21.2)](https://minecraft.wiki/w/Bundles_of_Bravery)
+* [The Garden Awakens (1.21.4)](https://minecraft.wiki/w/The_Garden_Awakens)
+* [Spring to Life (1.21.5)](https://minecraft.wiki/w/Spring_to_Life)
 
 ## Command Reference
 | Command | Description |
